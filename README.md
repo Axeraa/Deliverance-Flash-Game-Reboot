@@ -12,3 +12,11 @@ Mods for the Flash RPG *Deliverance* (AS1/AS2 SWF, 390x270). Nothing here contai
 
 ## Status
 Never run in a real Flash player or Ruffle. The scripts pass the mock-game tests only. Battle hooks, the cursor fix and the chapter's NPC injection rely on behavior inferred from decompiled code.
+
+## Builds
+`builds/` has ready-to-run patched SWFs (each is the original game plus the injected script):
+- `Deliverance_cheat.swf` - cheat panel, normal speed (20 fps)
+- `Deliverance_cheat_fast.swf` - cheat panel, 30 fps
+- `Deliverance_chapter.swf` - cheat panel + Slaver's Cove chapter (start: set chapter 6, warp to `temp_house`)
+
+Note: these contain the original game. The game is not mine; remove `builds/` if that is a problem for you.
